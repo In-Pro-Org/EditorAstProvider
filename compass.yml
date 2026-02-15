@@ -1,0 +1,16 @@
+name: EditorAstProvider
+id: ari:cloud:compass:eddcc978-84fc-448e-904c-0d4d7a6ccae6:component/dcebf165-b94d-4d6f-a806-e63f9a99f66a/e75ab634-57f3-4ae8-9646-d7d65e13dd32
+description: Browse script structure like a File System
+configVersion: 1
+typeId: SERVICE
+fields:
+  tier: 4
+links:
+  - name: null
+    type: REPOSITORY
+    url: https://github.com/In-Pro-Org/EditorAstProvider
+relationships:
+  DEPENDS_ON: []
+labels:
+  - source:github
+customFields: null
